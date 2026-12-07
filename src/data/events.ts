@@ -192,13 +192,13 @@ export const events: EventItem[] = [
     title: "Workshop with AWS",
     date: "December 8, 2026 · 17:00-20:30",
     isoDate: "2026-12-08T17:00:00+01:00",
-    location: "Munich Center (tba)",
+    location: "TUM Main Campus Room 0502.01.221",
     type: "Career",
     cardLogo: { src: awsLogo, alt: "AWS", size: "large" },
     partners: [{ name: "AWS", logo: awsLogo, website: "https://aws.amazon.com/" }],
     description: "Explore cloud computing and agentic AI in a hands-on workshop with AWS SGB. Put what you’ve learned into practice in a team challenge!",
     summary: "Join Women in CS @ TUM and AWS SGB for a guided workshop on cloud computing and agentic AI. You’ll work through practical exercises with a trainer and team up with other participants for a closing challenge (and possibly win a prize!). The workshop is designed for bachelor’s and master’s students with a technical foundation. Students of all genders are welcome, and women are especially encouraged to apply. There are 25 places available!",
-    signupNote: "More information coming soon",
+    signupLink: "https://luma.com/pwyjna4r",
   },
   // ===== Past =====
   {
