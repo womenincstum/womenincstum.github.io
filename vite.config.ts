@@ -18,7 +18,7 @@ export default defineConfig({
       },
     },
   },
-  cloudflare: false,
+  nitro: false,
   tanstackStart: {
     prerender: {
       enabled: true,
