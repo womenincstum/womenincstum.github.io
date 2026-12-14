@@ -89,14 +89,23 @@ import christmas2023_6 from "../assets/events/christmas-event-2023-6.jpg";
 import netlight2023 from "../assets/events/netlight-career-lunch-2023.jpg";
 import gender_pay_gap2023_1 from "../assets/events/gender-pay-gap-event-2023-1.jpg";
 import gender_pay_gap2023_2 from "../assets/events/gender-pay-gap-event-2023-2.jpg";
-import set2023_1 from "../assets/events/set-fair-2023-1.jpg"
-import set2023_2 from "../assets/events/set-fair-2023-2.jpg"
-import yoga2023_1 from "../assets/events/yoga-event-2023-1.jpg"
-import yoga2023_2 from "../assets/events/yoga-event-2023-2.jpg"
-import yoga2023_3 from "../assets/events/yoga-event-2023-3.jpg"
-import yoga2023_4 from "../assets/events/yoga-event-2023-4.jpg"
-import hacking2023_1 from "../assets/events/hacking-workshop-2023-1.jpg"
-import hacking2023_2 from "../assets/events/hacking-workshop-2023-2.jpg"
+import set2023_1 from "../assets/events/set-fair-2023-1.jpg";
+import set2023_2 from "../assets/events/set-fair-2023-2.jpg";
+import yoga2023_1 from "../assets/events/yoga-event-2023-1.jpg";
+import yoga2023_2 from "../assets/events/yoga-event-2023-2.jpg";
+import yoga2023_3 from "../assets/events/yoga-event-2023-3.jpg";
+import yoga2023_4 from "../assets/events/yoga-event-2023-4.jpg";
+import hacking2023_1 from "../assets/events/hacking-workshop-2023-1.jpg";
+import hacking2023_2 from "../assets/events/hacking-workshop-2023-2.jpg";
+import kiroNights1 from "../assets/events/kiro-nights-1.jpg";
+import kiroNights2 from "../assets/events/kiro-nights-2.jpg";
+import kiroNights3 from "../assets/events/kiro-nights-3.jpg";
+import kiroNights4 from "../assets/events/kiro-nights-4.jpg";
+import kiroNights5 from "../assets/events/kiro-nights-5.jpg";
+import kiroNights6 from "../assets/events/kiro-nights-6.jpg";
+import kiroNights7 from "../assets/events/kiro-nights-7.jpg";
+import kiroNights8 from "../assets/events/kiro-nights-8.jpg";
+import kiroNights9 from "../assets/events/kiro-nights-9.jpg";
 
 
 export type EventType = "Social" | "Workshop" | "Career" | "Internal";
@@ -159,7 +168,7 @@ export const events: EventItem[] = [
     type: "Internal",
     description: "We are excited to welcome our new members!",
     summary: "",
-    signupNote: "More information coming soon", 
+    signupNote: "More information coming soon",
   },*/
   {
     slug: "Optiver-1-2026",
@@ -187,20 +196,25 @@ export const events: EventItem[] = [
     summary: "Get practical advice for tackling technical interviews directly from an Optiver developer. Learn how to approach your preparation, bring your questions, and explore career opportunities with the Optiver team. Afterwards, keep the conversation going over pizza and drinks while connecting with recruiters, a developer, and fellow students. Open to all genders and fields of study. Register here for one of 50 places!",
     signupLink: "https://4xtvs.share.hsforms.com/2hyW-3iFlRV6YlheQMj0tNA",
   },
+  // ===== Past =====
   {
     slug: "AWS-2026",
-    title: "Workshop with AWS",
+    title: "Kiro Nights at TUM (with AWS)",
     date: "December 8, 2026 · 17:00-20:30",
     isoDate: "2026-12-08T17:00:00+01:00",
     location: "TUM Main Campus Room 0502.01.221",
     type: "Career",
     cardLogo: { src: awsLogo, alt: "AWS", size: "large" },
     partners: [{ name: "AWS", logo: awsLogo, website: "https://aws.amazon.com/" }],
-    description: "Explore cloud computing and agentic AI in a hands-on workshop with AWS SGB. Put what you’ve learned into practice in a team challenge!",
-    summary: "Join Women in CS @ TUM and AWS SGB for a guided workshop on cloud computing and agentic AI. You’ll work through practical exercises with a trainer and team up with other participants for a closing challenge (and possibly win a prize!). The workshop is designed for bachelor’s and master’s students with a technical foundation. Students of all genders are welcome, and women are especially encouraged to apply. There are 25 places available!",
+    description:
+      "Explore cloud computing and agentic AI in a hands-on workshop with AWS SGB. Put what you’ve learned into practice in a team challenge!",
+    summary:
+      "On December 8, we brought our communities together for 👻Kiro Nights at TUM, a hands-on evening exploring agentic AI and spec-driven development.\n" +
+      "Working with Kiro, participants explored the path from an initial idea to structured requirements, a technical design and a working application. Along the way, they experimented, asked questions and learned from one another.\n" +
+      "That shared curiosity is what we want to keep growing: a space where students can explore unfamiliar tools, exchange perspectives and find the confidence — and the people — to bring their ideas to life.",
     signupLink: "https://luma.com/pwyjna4r",
+    gallery: [kiroNights1, kiroNights2, kiroNights3, kiroNights4, kiroNights5, kiroNights6, kiroNights7, kiroNights8, kiroNights9],
   },
-  // ===== Past =====
   {
     slug: "info-night-WS2026/27",
     title: "Info Night - Get to know us!",
