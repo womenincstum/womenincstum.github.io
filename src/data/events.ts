@@ -107,6 +107,10 @@ import kiroNights7 from "../assets/events/kiro-nights-7.jpg";
 import kiroNights8 from "../assets/events/kiro-nights-8.jpg";
 import kiroNights9 from "../assets/events/kiro-nights-9.jpg";
 
+import itcs2026_1 from "../assets/events/ITCS-26-1.jpg";
+import itcs2026_2 from "../assets/events/ITCS-26-2.jpg";
+import itcs2026_3 from "../assets/events/ITCS-26-3.jpg";
+import itcs2026_4 from "../assets/events/ITCS-26-4.jpg";
 
 export type EventType = "Social" | "Workshop" | "Career" | "Internal";
 
@@ -232,9 +236,9 @@ export const events: EventItem[] = [
     isoDate: "2026-10-30T09:30:00+01:00",
     location: "MOC Event Center, Halle 3, Lilienthalallee 40, 80939 München",
     type: "Career",
-    description: "Connect with tech companies and discover new career paths at the ITCS Job Fair!",
-    summary: "Join us at the ITCS Job Fair! Explore exciting career opportunities in tech, meet potential employers, discover internships and job openings, and connect with professionals from the industry. A great chance to network and take the next step in your career!",
-    signupNote: "More information coming soon",
+    description: "An opportunity to connect with tech companies, explore career opportunities, and discover new professional paths at the ITCS Job Fair.",
+    summary: "At the ITCS Job Fair, participants explored career opportunities in tech, met potential employers, and discovered internships and job openings. The event provided a valuable opportunity to network with industry professionals, gain insights into the tech industry, and explore future career paths.",
+    gallery: [itcs2026_1, itcs2026_2, itcs2026_3, itcs2026_4],
   },
     {
     slug: "support-tum-cs-schnupperstudium-2026",
