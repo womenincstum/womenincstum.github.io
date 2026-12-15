@@ -5,27 +5,34 @@ import guardsquareLogo from "@/assets/partners/guardsquare.png";
 import euroaviaLogo from "@/assets/partners/euroavia-white.png";
 import gdscMunichLogo from "@/assets/partners/gdsc-munich-white.png";
 
+// photos
 import infoNight1 from "@/assets/events/info-night-2026-1.jpg";
 import infoNight2 from "@/assets/events/info-night-2026-2.jpg";
 import infoNight3 from "@/assets/events/info-night-2026-3.jpg";
+
 import optiver1 from "@/assets/events/optiver-2025-1.jpg";
+
 import rhl2026_1 from "@/assets/events/rhl-2026-1.jpg";
 import rhl2026_4 from "@/assets/events/rhl-2026-4.jpg";
 import rhl2026_5 from "@/assets/events/rhl-2026-5.jpg";
 import rhl2026_6 from "@/assets/events/rhl-2026-6.jpg";
 import rhl2026_7 from "@/assets/events/rhl-2026-7.jpg";
 import rhl2026_8 from "@/assets/events/rhl-2026-8.jpg";
+
 import optiver2024_1 from "@/assets/events/optiver-2024-1.jpg";
 import optiver2024_2 from "@/assets/events/optiver-2024-2.jpg";
 import optiver2024_3 from "@/assets/events/optiver-2024-3.jpg";
 import optiver2024_4 from "@/assets/events/optiver-2024-4.jpg";
 import optiver2024_5 from "@/assets/events/optiver-2024-5.jpg";
+
 import bias2025_1 from "@/assets/events/bias-2025-1.jpg";
 import bias2025_2 from "@/assets/events/bias-2025-2.jpg";
+
 import phd2025_1 from "@/assets/events/phd-2025-1.png";
 import phd2025_2 from "@/assets/events/phd-2025-2.png";
 import phd2025_3 from "@/assets/events/phd-2025-3.png";
 import phd2025_4 from "@/assets/events/phd-2025-4.webp";
+
 import onboarding1 from "@/assets/events/onboarding-2026-1.jpg";
 import onboarding2 from "@/assets/events/onboarding-2026-2.jpg";
 import onboarding3 from "@/assets/events/onboarding-2026-3.jpg";
@@ -33,17 +40,20 @@ import onboarding4 from "@/assets/events/onboarding-2026-4.jpg";
 import onboarding5 from "@/assets/events/onboarding-2026-5.jpg";
 import onboarding6 from "@/assets/events/onboarding-2026-6.jpg";
 import onboarding7 from "@/assets/events/onboarding-2026-7.jpg";
+
 import schnupperstudium0 from "@/assets/events/schnupperstudium.jpeg";
 import schnupperstudium1 from "@/assets/events/schnupperstudium-1.jpeg";
 import schnupperstudium2 from "@/assets/events/schnupperstudium-2.jpeg";
 import schnupperstudium3 from "@/assets/events/schnupperstudium-3.jpeg";
 import schnupperstudium4 from "@/assets/events/schnupperstudium-4.jpeg";
 import schnupperstudium5 from "@/assets/events/schnupperstudium-5.jpeg";
+
 import eu1 from "@/assets/events/eu.jpeg";
 import eu2 from "@/assets/events/eu-2.png";
 import eu3 from "@/assets/events/eu-3.png";
 import eu4 from "@/assets/events/eu-4.png";
 import eu5 from "@/assets/events/eu-5.png";
+
 import utum0 from "@/assets/events/utum.jpg";
 import utum1 from "@/assets/events/utum-1.jpg";
 import utum2 from "@/assets/events/utum-2.jpg";
@@ -59,44 +69,56 @@ import utum12 from "@/assets/events/utum-12.jpg";
 import utum13 from "@/assets/events/utum-13.jpg";
 import utum14 from "@/assets/events/utum-14.jpg";
 import utum15 from "@/assets/events/utum-15.jpg";
+
 import rhl2025_1 from "../assets/events/rhl-2025-1.jpeg";
 import rhl2025_2 from "../assets/events/rhl-2025-2.jpeg";
 import rhl2025_3 from "../assets/events/rhl-2025-3.jpeg";
 import rhl2025_4 from "../assets/events/rhl-2025-4.jpeg";
+
 import recruiting2025_1 from "../assets/events/recruiting-event-2025-1.jpeg";
 import recruiting2025_2 from "../assets/events/recruiting-event-2025-2.jpeg";
 import recruiting2025_3 from "../assets/events/recruiting-event-2025-3.jpeg";
 import recruiting2025_4 from "../assets/events/recruiting-event-2025-4.jpeg";
 import recruiting2025_5 from "../assets/events/recruiting-event-2025-5.jpeg";
+
 import phd2024_1 from "../assets/events/phd-event-2024-1.jpg";
 import phd2024_2 from "../assets/events/phd-event-2024-2.jpg";
 import phd2024_3 from "../assets/events/phd-event-2024-3.jpg";
 import phd2024_4 from "../assets/events/phd-event-2024-4.jpg";
+
 import recruiting2024_1 from "../assets/events/recruiting-event-2024-1.jpg";
 import recruiting2024_2 from "../assets/events/recruiting-event-2024-2.jpg";
 import recruiting2024_3 from "../assets/events/recruiting-event-2024-3.jpg";
 import recruiting2024_4 from "../assets/events/recruiting-event-2024-4.jpg";
 import recruiting2024_5 from "../assets/events/recruiting-event-2024-5.jpg";
 import recruiting2024_6 from "../assets/events/recruiting-event-2024-6.jpg";
+
 import exam_prep2024_1 from "../assets/events/exam-preparation-ws24-1.jpg";
 import exam_prep2024_2 from "../assets/events/exam-preparation-ws24-2.jpg";
+
 import christmas2023_1 from "../assets/events/christmas-event-2023-1.jpg";
 import christmas2023_2 from "../assets/events/christmas-event-2023-2.jpg";
 import christmas2023_3 from "../assets/events/christmas-event-2023-3.jpg";
 import christmas2023_4 from "../assets/events/christmas-event-2023-4.jpg";
 import christmas2023_5 from "../assets/events/christmas-event-2023-5.jpg";
 import christmas2023_6 from "../assets/events/christmas-event-2023-6.jpg";
+
 import netlight2023 from "../assets/events/netlight-career-lunch-2023.jpg";
+
 import gender_pay_gap2023_1 from "../assets/events/gender-pay-gap-event-2023-1.jpg";
 import gender_pay_gap2023_2 from "../assets/events/gender-pay-gap-event-2023-2.jpg";
+
 import set2023_1 from "../assets/events/set-fair-2023-1.jpg";
 import set2023_2 from "../assets/events/set-fair-2023-2.jpg";
+
 import yoga2023_1 from "../assets/events/yoga-event-2023-1.jpg";
 import yoga2023_2 from "../assets/events/yoga-event-2023-2.jpg";
 import yoga2023_3 from "../assets/events/yoga-event-2023-3.jpg";
 import yoga2023_4 from "../assets/events/yoga-event-2023-4.jpg";
+
 import hacking2023_1 from "../assets/events/hacking-workshop-2023-1.jpg";
 import hacking2023_2 from "../assets/events/hacking-workshop-2023-2.jpg";
+
 import kiroNights1 from "../assets/events/kiro-nights-1.jpg";
 import kiroNights2 from "../assets/events/kiro-nights-2.jpg";
 import kiroNights3 from "../assets/events/kiro-nights-3.jpg";
@@ -107,6 +129,11 @@ import kiroNights7 from "../assets/events/kiro-nights-7.jpg";
 import kiroNights8 from "../assets/events/kiro-nights-8.jpg";
 import kiroNights9 from "../assets/events/kiro-nights-9.jpg";
 
+import info2627_1 from "../assets/events/info-night-ws26-1.jpg";
+import info2627_2 from "../assets/events/info-night-ws26-2.jpg";
+import info2627_3 from "../assets/events/info-night-ws26-3.jpg";
+import info2627_4 from "../assets/events/info-night-ws26-4.jpg";
+import info2627_5 from "../assets/events/info-night-ws26-5.jpg";
 
 export type EventType = "Social" | "Workshop" | "Career" | "Internal";
 
@@ -222,8 +249,9 @@ export const events: EventItem[] = [
     isoDate: "2026-10-26T18:00:00",
     location: "StudiTUM Garching, Room: 5532.EG.002",
     type: "Social",
-    description: "Meet our team, enjoy games, tea and hot chocolate, and connect with other women in your field.",
-    summary: "Join Women in CS @ TUM for a cozy Info Night! Meet our team, enjoy games, tea and hot chocolate, and connect with other women in computer science. Come hang out and get to know our community!",
+    description: "A cozy evening of games, tea, and hot chocolate, where participants met our team and connected with other women in computer science.",
+    summary: "Our Info Night brought together women in computer science for a cozy evening of games, tea, hot chocolate, and conversations. Participants had the opportunity to meet the Women in CS @ TUM team, get to know our community, and make new connections in a relaxed and welcoming atmosphere.", 
+    gallery: [info2627_1, info2627_2, info2627_3, info2627_4, info2627_5],
   },
   {
     slug: "ITCS-2026",
