@@ -28,9 +28,9 @@ import optiver2024_5 from "@/assets/events/optiver-2024-5.jpg";
 import bias2025_1 from "@/assets/events/bias-2025-1.jpg";
 import bias2025_2 from "@/assets/events/bias-2025-2.jpg";
 
-import phd2025_1 from "@/assets/events/phd-2025-1.png";
-import phd2025_2 from "@/assets/events/phd-2025-2.png";
-import phd2025_3 from "@/assets/events/phd-2025-3.png";
+import phd2025_1 from "@/assets/events/phd-2025-1.jpg";
+import phd2025_2 from "@/assets/events/phd-2025-2.jpg";
+import phd2025_3 from "@/assets/events/phd-2025-3.jpg";
 import phd2025_4 from "@/assets/events/phd-2025-4.webp";
 
 import onboarding1 from "@/assets/events/onboarding-2026-1.jpg";
@@ -49,10 +49,10 @@ import schnupperstudium4 from "@/assets/events/schnupperstudium-4.jpeg";
 import schnupperstudium5 from "@/assets/events/schnupperstudium-5.jpeg";
 
 import eu1 from "@/assets/events/eu.jpeg";
-import eu2 from "@/assets/events/eu-2.png";
-import eu3 from "@/assets/events/eu-3.png";
-import eu4 from "@/assets/events/eu-4.png";
-import eu5 from "@/assets/events/eu-5.png";
+import eu2 from "@/assets/events/eu-2.jpg";
+import eu3 from "@/assets/events/eu-3.jpg";
+import eu4 from "@/assets/events/eu-4.jpg";
+import eu5 from "@/assets/events/eu-5.jpg";
 
 import utum0 from "@/assets/events/utum.jpg";
 import utum1 from "@/assets/events/utum-1.jpg";
