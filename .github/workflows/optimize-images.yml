@@ -1,0 +1,25 @@
+name: Optimize images
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "src/assets/events/**"
+      - "src/assets/members/**"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  optimize:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: calibreapp/image-actions@1.6.0
+        with:
+          jpegQuality: "80"
+          webpQuality: "80"
+          minPctChange: "10"
+          ignorePaths: "node_modules/**,src/assets/partners/**,src/assets/*.*,public/**"
