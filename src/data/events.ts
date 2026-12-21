@@ -209,6 +209,8 @@ export const events: EventItem[] = [
     summary: "",
     signupNote: "More information coming soon",
   },*/
+
+  // ===== Past =====
   {
     slug: "Optiver-1-2026",
     title: "Coffee Chats with Optiver",
@@ -221,10 +223,10 @@ export const events: EventItem[] = [
     description:
       "Get personalised CV feedback, explore career opportunities at Optiver, and ask your questions in a 20-minute coffee chat with a recruiter.",
     summary:
-      "What could your next career move look like? Sit down one-on-one with an Optiver recruiter to explore internships and roles in software engineering, quantitative research, and trading. Bring your CV for feedback, ask about the application process, or find out what it’s like to work at Optiver. You set the agenda for your 20-minute conversation. Open to all genders and fields of study. Register here for one of the limited places!",
-    signupLink: "https://4xtvs.share.hsforms.com/2KGo5OCczSb-KfKuUW7segA",
+      "Our Coffee Chats with Optiver gave participants the chance to sit down one-on-one with Optiver recruiters in a relaxed, personal setting.\n" +
+      "In 20-minute conversations, they asked questions about internships and roles in software engineering, quantitative research and trading, got feedback on their CVs and learned what it is really like to work at Optiver.\n" +
+      "A big thank you to the Optiver team for their time and honest advice, and to everyone who joined us!",
   },
-  // ===== Past =====
   {
     slug: "Optiver-2-2026",
     title: "Interview Tips with Optiver",
@@ -240,7 +242,6 @@ export const events: EventItem[] = [
       "On December 2, we teamed up with Optiver for an evening of practical insights and great conversations.\n" +
       "In an interactive technical interview workshop, participants got hands-on tips for tackling technical interviews. Together, we worked through a real interview case, exchanged ideas and collaborated on a solution.\n" +
       "Afterwards, we continued the conversations over pizza, drinks and some Optiver merchandise. A big thank you to the Optiver team for sharing their time and experience, and to everyone who joined us. Moments like these show how much we can learn from each other and from people in the industry.",
-    signupLink: "https://4xtvs.share.hsforms.com/2hyW-3iFlRV6YlheQMj0tNA",
     gallery: [
       optiver26tipps_1,
       optiver26tipps_2,
@@ -265,7 +266,6 @@ export const events: EventItem[] = [
       "On December 8, we brought our communities together for 👻Kiro Nights at TUM, a hands-on evening exploring agentic AI and spec-driven development.\n" +
       "Working with Kiro, participants explored the path from an initial idea to structured requirements, a technical design and a working application. Along the way, they experimented, asked questions and learned from one another.\n" +
       "That shared curiosity is what we want to keep growing: a space where students can explore unfamiliar tools, exchange perspectives and find the confidence — and the people — to bring their ideas to life.",
-    signupLink: "https://luma.com/pwyjna4r",
     gallery: [
       kiroNights1,
       kiroNights2,
