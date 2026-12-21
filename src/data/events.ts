@@ -25,12 +25,12 @@ import optiver2024_3 from "@/assets/events/optiver-2024-3.jpg";
 import optiver2024_4 from "@/assets/events/optiver-2024-4.jpg";
 import optiver2024_5 from "@/assets/events/optiver-2024-5.jpg";
 
-import optiver26tipps_1 from "@/assets/events/Optiver_26_Tipps_1";
-import optiver26tipps_2 from "@/assets/events/Optiver_26_Tipps_2";
-import optiver26tipps_3 from "@/assets/events/Optiver_26_Tipps_3";
-import optiver26tipps_4 from "@/assets/events/Optiver_26_Tipps_4";
-import optiver26tipps_5 from "@/assets/events/Optiver_26_Tipps_5";
-import optiver26tipps_6 from "@/assets/events/Optiver_26_Tipps_6";
+import optiver26tipps_1 from "@/assets/events/Optiver_26_Tipps_1.JPG";
+import optiver26tipps_2 from "@/assets/events/Optiver_26_Tipps_2.JPG";
+import optiver26tipps_3 from "@/assets/events/Optiver_26_Tipps_3.JPG";
+import optiver26tipps_4 from "@/assets/events/Optiver_26_Tipps_4.JPG";
+import optiver26tipps_5 from "@/assets/events/Optiver_26_Tipps_5.jpg";
+import optiver26tipps_6 from "@/assets/events/Optiver_26_Tipps_6.JPG";
 
 import bias2025_1 from "@/assets/events/bias-2025-1.jpg";
 import bias2025_2 from "@/assets/events/bias-2025-2.jpg";
