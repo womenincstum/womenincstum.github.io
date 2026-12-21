@@ -29,8 +29,8 @@ import optiver26tipps_1 from "@/assets/events/Optiver_26_Tipps_1";
 import optiver26tipps_2 from "@/assets/events/Optiver_26_Tipps_2";
 import optiver26tipps_3 from "@/assets/events/Optiver_26_Tipps_3";
 import optiver26tipps_4 from "@/assets/events/Optiver_26_Tipps_4";
-import optiver26tipps_5 from "@/assets/events/Optiver_26_Tipps_4";
-import optiver26tipps_6 from "@/assets/events/Optiver_26_Tipps_4";
+import optiver26tipps_5 from "@/assets/events/Optiver_26_Tipps_5";
+import optiver26tipps_6 from "@/assets/events/Optiver_26_Tipps_6";
 
 import bias2025_1 from "@/assets/events/bias-2025-1.jpg";
 import bias2025_2 from "@/assets/events/bias-2025-2.jpg";
