@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import sabrinaImg from "@/assets/members/sabrina.jpg";
 import sofiiaImg from "@/assets/members/sofiia.jpg";
-import sarraImg from "@/assets/members/sarra.png";
+import sarraImg from "@/assets/members/sarra.jpg";
 import maissaImg from "@/assets/members/maissa.jpg";
 import anastasiiaImg from "@/assets/members/anastasiia.jpg";
 import alinaImg from "@/assets/members/alina.jpg";
