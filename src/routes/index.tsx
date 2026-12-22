@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Calendar, MapPin, Handshake, Users, Star, Sparkles, MessageCircle, Mail, Linkedin, Instagram } from "lucide-react";
+import { ArrowRight, Calendar, MapPin, Handshake, Users, Star, Sparkles, MessageCircle, Mail, Linkedin, Instagram, Heart } from "lucide-react";
 import heroImg1200 from "@/assets/hero-team-1200.webp";
 import heroImg800 from "@/assets/hero-team-800.webp";
 import optiverLogo from "@/assets/partners/optiver.svg";
@@ -263,7 +263,7 @@ function Landing() {
               Become a partner <ArrowRight size={16} />
             </a>
           </div>
-          {/* Sponsor / Donate card — re-enable once officially gemeinnützig
+          {/* Sponsor / Donate card — re-enable once officially gemeinnützig */
           <div className="glass rounded-3xl p-8 lg:p-10 relative overflow-hidden">
             <Heart className="absolute -right-4 -bottom-4 text-primary/20" size={180} />
             <h3 className="text-2xl lg:text-3xl font-bold">Donate</h3>
@@ -274,7 +274,7 @@ function Landing() {
               Support us <ArrowRight size={16} />
             </a>
           </div>
-          */}
+          }
         </div>
       </section>
 
