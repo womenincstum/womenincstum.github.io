@@ -106,6 +106,9 @@ import kiroNights6 from "../assets/events/kiro-nights-6.jpg";
 import kiroNights7 from "../assets/events/kiro-nights-7.jpg";
 import kiroNights8 from "../assets/events/kiro-nights-8.jpg";
 import kiroNights9 from "../assets/events/kiro-nights-9.jpg";
+import summer2026_1 from "../assets/events/summer-party-2026-1.jpg";
+import summer2026_2 from "../assets/events/summer-party-2026-2.jpg";
+import summer2026_3 from "../assets/events/summer-party-2026-3.jpg";
 
 
 export type EventType = "Social" | "Workshop" | "Career" | "Internal";
@@ -270,6 +273,8 @@ export const events: EventItem[] = [
     location: "Munich",
     type: "Internal",
     description: "A social to wrap up the semester and celebrate what we've accomplished over the past months.",
+    summary: "The club's active members as well as some alumni met up at a rooftop bar in Munich's Werksviertel, as a fun get-together during the semester break.",
+    gallery: [summer2026_1, summer2026_2, summer2026_3],
   },
   {
     slug: "women-in-venture-startups-2026",
